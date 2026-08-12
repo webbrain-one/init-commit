@@ -1,3 +1,5 @@
+
+
 ![preivew](https://static.yuy1n.io/initcommit-info-demo.png)
 
 <p align="center">
@@ -38,7 +40,7 @@ NUXT_GITHUB_TOKEN=
 corepack enable
 pnpm install
 
-# serve in dev mode, with hot reload at localhost:3000
+# serve in dev mode, with hot reload at localhost:3003
 pnpm dev
 
 # build for production
